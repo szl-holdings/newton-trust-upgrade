@@ -1,0 +1,23 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "index.html",
+  "static",
+  "static/index.html",
+  "style.css"
+ ],
+ "generated_utc": "2026-11-26T23:33:19Z",
+ "head": "5f9b0e3328234386a63916e414d05099ae31f25e",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/newton-trust-upgrade",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
