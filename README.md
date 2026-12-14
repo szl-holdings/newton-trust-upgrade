@@ -2,10 +2,20 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/newton-trust-upgrade](https://huggingface.co/spaces/SZLHOLDINGS/newton-trust-upgrade), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The repository is an operational GitHub-side source mirror of the Hugging Face Space and carries its frontend, backend and Dockerfile. Clinical status and accepted data types are UNKNOWN: the excerpt does not establish a non-clinical, no patient data, no PHI or synthetic-only boundary.
+
 ## Run it
 
 - ```bash
 docker build -t newton-trust-upgrade . && docker run -p 7860:7860 newton-trust-upgrade
+## What this is NOT
+
+- Not a GPU or performance claim: the RUNNING status was measured on 2026-11-14 using shared `cpu-basic` hardware, with no GPU or performance claims.
+- Not itself a receipt: the Space card describes function and measured status only; verified estate receipts live on the tamper-evident chain and public datasets.
+- Not a complete binary mirror: binaries remain on the Space, and nothing was fabricated to fill skipped content.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/newton-trust-upgrade
 
