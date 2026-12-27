@@ -91,7 +91,7 @@ TRUST-ANCHOR × Khipu — the receipted agent demo: trust upgrades bound to live
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/newton-trust-upgrade](https://huggingface.co/SZLHOLDINGS/newton-trust-upgrade)
+- **Repo:** [SZLHOLDINGS/newton-trust-upgrade](https://huggingface.co/spaces/SZLHOLDINGS/newton-trust-upgrade)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
